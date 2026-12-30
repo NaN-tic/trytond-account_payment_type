@@ -217,3 +217,11 @@ msgstr "Pagaments"
 msgctxt "view:party.party:"
 msgid "Payment types"
 msgstr "Tipus de pagaments"
+
+msgctxt "model:account.payment.type,string:"
+msgid "Account Payment Type"
+msgstr "Tipus de pagament"
+
+msgctxt "model:party.account.payment.type,string:"
+msgid "Party Account Payment Type"
+msgstr "Tipus d'ordre de pagament de tercer"
